@@ -203,23 +203,23 @@ importers:
         specifier: ^2.0.0
         version: 2.0.0
       '@inglorious/firebase':
-        specifier: ^0.2.0
-        version: 0.2.0(@capacitor-firebase/analytics@8.6.0(@capacitor/core@8.6.2)(firebase@12.19.0))(@capacitor-firebase/messaging@8.6.0(@capacitor/core@8.6.2)(firebase@12.19.0))(@capacitor/core@8.6.2)(firebase@12.19.0)
+        specifier: ^0.2.1
+        version: 0.2.1(@capacitor-firebase/analytics@8.6.0(@capacitor/core@8.6.2)(firebase@12.19.0))(@capacitor-firebase/messaging@8.6.0(@capacitor/core@8.6.2)(firebase@12.19.0))(@capacitor/core@8.6.2)(firebase@12.19.0)
       '@inglorious/i18n':
-        specifier: ^2.1.0
-        version: 2.1.0(@typescript/typescript6@6.0.2)
+        specifier: ^2.1.2
+        version: 2.1.2(@typescript/typescript6@6.0.2)
       '@inglorious/store':
-        specifier: ^12.9.0
-        version: 12.9.0(@inglorious/utils@5.4.0)
+        specifier: ^12.9.6
+        version: 12.9.6(@inglorious/utils@5.10.0)
       '@inglorious/supabase':
-        specifier: ^0.13.2
-        version: 0.13.2(@supabase/supabase-js@2.119.2)
+        specifier: ^0.14.0
+        version: 0.14.0(@supabase/supabase-js@2.119.2)
       '@inglorious/ui':
-        specifier: ^9.20.3
-        version: 9.20.3(@inglorious/store@12.9.0(@inglorious/utils@5.4.0))(@inglorious/utils@5.4.0)(@inglorious/web@6.31.0(@inglorious/store@12.9.0(@inglorious/utils@5.4.0)))
+        specifier: ^9.21.1
+        version: 9.21.1(@inglorious/store@12.9.6(@inglorious/utils@5.10.0))(@inglorious/utils@5.10.0)(@inglorious/web@6.32.0(@inglorious/store@12.9.6(@inglorious/utils@5.10.0)))
       '@inglorious/web':
-        specifier: ^6.31.0
-        version: 6.31.0(@inglorious/store@12.9.0(@inglorious/utils@5.4.0))
+        specifier: ^6.32.0
+        version: 6.32.0(@inglorious/store@12.9.6(@inglorious/utils@5.10.0))
       '@supabase/supabase-js':
         specifier: ^2.118.0
         version: 2.119.2
@@ -240,14 +240,14 @@ importers:
         specifier: ^3.0.3
         version: 3.0.3
       '@inglorious/capacitor':
-        specifier: ^0.5.1
-        version: 0.5.1(@types/node@26.6.6)
+        specifier: ^0.5.2
+        version: 0.5.2(@types/node@26.6.6)
       '@inglorious/eslint-config':
-        specifier: ^1.2.0
-        version: 1.2.0(@eslint/js@10.0.1(eslint@10.15.0(jiti@2.7.0)))(@typescript-eslint/eslint-plugin@8.73.0(@typescript-eslint/parser@8.73.0(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2))(@typescript-eslint/parser@8.73.0(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2))(eslint-plugin-simple-import-sort@14.0.0(eslint@10.15.0(jiti@2.7.0)))(eslint@10.15.0(jiti@2.7.0))
+        specifier: ^1.2.2
+        version: 1.2.2(@eslint/js@10.0.1(eslint@10.15.0(jiti@2.7.0)))(@typescript-eslint/eslint-plugin@8.73.0(@typescript-eslint/parser@8.73.0(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2))(@typescript-eslint/parser@8.73.0(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2))(eslint-plugin-simple-import-sort@14.0.0(eslint@10.15.0(jiti@2.7.0)))(eslint@10.15.0(jiti@2.7.0))
       '@inglorious/vite-plugin-hmr':
-        specifier: ^1.1.0
-        version: 1.1.0(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^1.1.1
+        version: 1.1.1(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@types/node':
         specifier: ^26.4.1
         version: 26.6.6
@@ -395,8 +395,8 @@ packages:
     resolution: {integrity: sha512-CXvKMFvM80ihI7Vox9jb+kQjnyjESQNPM+vB7U0Zz6TWuZA+Z/FL0QPMH300h33qJtIx+REeBhXqWOPW48TcAQ==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/helper-string-parser@8.1.2':
-    resolution: {integrity: sha512-TRz5Z0MgfIfWqwEIq/pCpUpEXQxUt2Ig2ZbxG3SdmhSbHMAFFYGOix0kI4JLV371/TA+qWnQ4xWHPWjojkyRFA==}
+  '@babel/helper-string-parser@8.1.3':
+    resolution: {integrity: sha512-5HTuREtgj0xIc345zU4gtD2+3vIPkZpJw7wUYytt/mzBTQN2mWpGr1nxYiocYa2E8sWggRkrSg/k7BK51pAxIg==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/helper-validator-identifier@7.29.7':
@@ -424,8 +424,8 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  '@babel/parser@8.1.2':
-    resolution: {integrity: sha512-ZDKU7vaX0VORd2BhaO+3FKr/30TKjbUy3SMZcydiPngnAb+MesgUoh5SJcE5EwEyBj14M5J6fK56GuBqvYmOpw==}
+  '@babel/parser@8.1.3':
+    resolution: {integrity: sha512-v3ck2WN7jn8gEJlEfIDEwTM8dCBjOac1CZjolvB6/r0O1ome6E7xS2cDQEOQqESRQZWWrLrhnjxD0qjmZ8QBgg==}
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
@@ -822,8 +822,8 @@ packages:
     resolution: {integrity: sha512-UjI/dKmwJwT9pOszJitq2G6EObZPnsZUfdCr92z2TlF3EZK9J3EdfOKUrCzHl6wFthbzwhzl1Soc/UIwxRiq6w==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/types@8.1.2':
-    resolution: {integrity: sha512-uXt6qt2f5G61jZwNIzK1RKu7l5Xjt1VXtPPOGuVveha9fxbx0QM94U1kM4pFZKTRLjWK+X8vmwjwbIemJjiQTA==}
+  '@babel/types@8.1.3':
+    resolution: {integrity: sha512-eBREGwDHRPHtdsg44t071GE2KRDEuJrf0J2uT5/qvJPB2+pfPZOKlx93dMZOFkE7QW5G0JWoczySD7a01Jf0iw==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
   '@cacheable/memory@2.2.0':
@@ -1469,17 +1469,17 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@inglorious/capacitor@0.5.1':
-    resolution: {integrity: sha512-exp6r24Gk/IwnCu2o8igIyuY7N7KUwdLiA9fRmQwo7up/YCZPcweoOZq1S8CDVmb73CkBwwIoyqAA0bUJ7fEAQ==}
+  '@inglorious/capacitor@0.5.2':
+    resolution: {integrity: sha512-YvrgRW3Bxe4u9lL2+ziIDqO+YTQU0C8LTSBOlZDHIngg406d+7pzKW8zhKNq0mte6PbPA/E8XUVFDg52P1AZEQ==}
     engines: {node: '>= 26'}
     hasBin: true
 
-  '@inglorious/eslint-config@1.2.0':
-    resolution: {integrity: sha512-DKIVi0wnkzSAk9Wtdx3X3U34Mqj4U3zDH8SQzlN9kakyRzld8g9IyWJRI1O8maZ2WT+YIjg0PqiNrKAoG7SSUg==}
+  '@inglorious/eslint-config@1.2.2':
+    resolution: {integrity: sha512-3DVShT+JX22ZFaDKDFolNCEv0LIgzjrwvnsr+RSzkpuM0HZ+qlsWVk+tKLwWhcuPDkebz9WrIeeUMeiBE5C4zQ==}
     peerDependencies:
       '@eslint/js': ^9.34.0 || ^10.0.0
-      '@typescript-eslint/eslint-plugin': ^8.69.0
-      '@typescript-eslint/parser': ^8.69.0
+      '@typescript-eslint/eslint-plugin': ^8.73.0
+      '@typescript-eslint/parser': ^8.73.0
       eslint: ^9.34.0 || ^10.0.0
       eslint-plugin-react: ^7.37.5
       eslint-plugin-simple-import-sort: ^12.1.1 || ^14.0.0
@@ -1494,8 +1494,8 @@ packages:
       eslint-plugin-tailwindcss:
         optional: true
 
-  '@inglorious/firebase@0.2.0':
-    resolution: {integrity: sha512-g9YRj3uA6gTSgQZwnjrvQO35jyiMdWrUZ4VNSbTLww7ho67VuR0u7tGp7YhkEvKT77Pp2+UZtRT9PTuniVVOVQ==}
+  '@inglorious/firebase@0.2.1':
+    resolution: {integrity: sha512-qlwRJP1EvXtFb44E4sxv+PON1wAh86axQnlOYetojwzSoF9l9VXBGHl3QzgHkrIi5ciYZME8VcsTHSzYqbWnVg==}
     engines: {node: '>= 26'}
     peerDependencies:
       '@capacitor-firebase/analytics': ^8.5.2
@@ -1508,46 +1508,46 @@ packages:
       '@capacitor-firebase/messaging':
         optional: true
 
-  '@inglorious/i18n@2.1.0':
-    resolution: {integrity: sha512-BBs+9mJo6t3nNHokiWMHYfGneQFmBvgwAbOiyW9ixOMCM9x1ee9GKJXpY2Kb5eTPa3Isnk0G98pm08m75MKNYg==}
+  '@inglorious/i18n@2.1.2':
+    resolution: {integrity: sha512-7s1pEzpI+uN3fG0I7+XPV6uZ+H0wu0t7w0MaxYI0wguM1NdC/MR3860NTlItWAXWhjHKZU4FLvdrM6yiK5rkQA==}
     engines: {node: '>= 26'}
 
-  '@inglorious/store@12.9.0':
-    resolution: {integrity: sha512-yy75HnXqv9VlAhWgr2RjRUOvhlbYA1ADgQ+DQjmyPrx1muNaIYrm9d3rSEpHsZJqwNbygygoOctpDotNFHxbbQ==}
+  '@inglorious/store@12.9.6':
+    resolution: {integrity: sha512-VfD14t9dAe+tqSWCQd7UFR2ydC/1JizUOzE0i5ztq9RGcCwyJFNvZlTbExTAvpdMgGLMWd6oVJFzd3FndgKOBQ==}
     engines: {node: '>= 26'}
     peerDependencies:
-      '@inglorious/utils': ^5.4.0
+      '@inglorious/utils': ^5.7.0
 
-  '@inglorious/supabase@0.13.2':
-    resolution: {integrity: sha512-Z/B7JzpT459DX2ajLijRusLmzjzXrjZqtPwpTxl+BGaU3e7sG85+lCNtduRTAtG+3f32/F3lhHx9aNvPdpc/CA==}
+  '@inglorious/supabase@0.14.0':
+    resolution: {integrity: sha512-MHM8uS8kKyv+j/GdMPFtSdl1bdEP8cLWVtoEKxlP1aWh6nqazUCVHDS32a7RUUB0Uf2kbQ1VMVT3G50YVJjGiA==}
     engines: {node: '>= 26'}
     hasBin: true
     peerDependencies:
-      '@supabase/supabase-js': ^2.119.0
+      '@supabase/supabase-js': ^2.119.2
 
-  '@inglorious/ui@9.20.3':
-    resolution: {integrity: sha512-kzwMTBMqApWm2w+xKjeh/QPLbKHs/0qJTuD0S2KvHcDmwRqmazqyxMOaeLjy+wNsObhM4Bsb3HmXz9x5kM1AEQ==}
+  '@inglorious/ui@9.21.1':
+    resolution: {integrity: sha512-eW+ZPT1QMLiTilbtYfmWoffOKMuHoyQQtTa8Nw0mbaKQP5EMn1bc4p6dhn9wNB9orl4HJM8QmQIou34siAaETg==}
     engines: {node: '>= 26'}
     peerDependencies:
-      '@inglorious/store': ^12.7.0
-      '@inglorious/utils': ^5.4.0
-      '@inglorious/web': ^6.30.0
+      '@inglorious/store': ^12.9.4
+      '@inglorious/utils': ^5.4.4
+      '@inglorious/web': ^6.32.0
 
-  '@inglorious/utils@5.4.0':
-    resolution: {integrity: sha512-F9KrKDJ5bofo1S0hm29bQ9RDFrm1nT358c/8Th9hU9c+EZageXRFSMQObkzIZwtoadfBStJYA4jsf4ZzfHV1xw==}
+  '@inglorious/utils@5.10.0':
+    resolution: {integrity: sha512-nroxt9fXseWICkl6EzXMZRhwnUmQ9HX2smIBSTx60RZ5EE5tnQXh+gAJc0mxB92ODJkYlrzf5VvLs2QXF8Th3Q==}
     engines: {node: '>= 26'}
 
-  '@inglorious/vite-plugin-hmr@1.1.0':
-    resolution: {integrity: sha512-a/mnVc85xXFJBZpclEvKAhdoF7UNqrBvHiXsrlz8LMRAA8/rwJh0XgIBEuBVvpYPYe1t981LDC24ThCFPb+SHA==}
-    engines: {node: '>= 22'}
+  '@inglorious/vite-plugin-hmr@1.1.1':
+    resolution: {integrity: sha512-MJ3hhthUBVmuXzia7PmfmawcARqjGx/IRUSWsSg1DuPEmBTwe/liWGC77HkVxdttV4Si9FcR2WP8qaHG6Xn4fQ==}
+    engines: {node: '>= 26'}
     peerDependencies:
       vite: ^7.1.3 || ^8.0.0
 
-  '@inglorious/web@6.31.0':
-    resolution: {integrity: sha512-IRQ2vF1t4XLg1emPFevr0FjsPTD/aB0APgTPhY+JL1y0dI2BJZp3pDXlRvWIKn8PResEL09eJwK+fsXRv0I9lA==}
+  '@inglorious/web@6.32.0':
+    resolution: {integrity: sha512-91N46d4mIvxEAgi5xbRH3E5HlmEfC2enz2yGw0X7TFfdxDJqe+p9F7HDsSqSt2guJuWWwbXy2uzfntI0YNU5Kg==}
     engines: {node: '>= 26'}
     peerDependencies:
-      '@inglorious/store': ^12.9.0
+      '@inglorious/store': ^12.9.4
 
   '@ionic/cli-framework-output@2.2.8':
     resolution: {integrity: sha512-TshtaFQsovB4NWRBydbNFawql6yul7d5bMiW1WYYf17hd99V6xdDdk3vtF51bw6sLkxON3bDQpWsnUc9/hVo3g==}
@@ -2973,8 +2973,8 @@ packages:
     resolution: {integrity: sha512-Z+8unD6em/MJwyrkWQ2M3wygRGI1+MztbutiNwk1DCuEPXOZRWGjtcMPZYP1exY9iNZMhd7ZOSMQSo9WYtiQRw==}
     hasBin: true
 
-  i18next@27.2.2:
-    resolution: {integrity: sha512-1/AJgz/bpE/YL6tqekQlZAzDhkmrUBbgU8+Xon/Lwv6c5WdYuyFZ9mb86OVfR2C2XujUDT7Rz23Ydaq4l981lA==}
+  i18next@27.2.10:
+    resolution: {integrity: sha512-v2hQPOZ4yvfhK5CNyXevVjneTX85rDxgTKSV96tftmp89yrF1MEFIDV0i6jYKEnzR3lnWDe62HktDFy6624/UQ==}
     engines: {node: '>=22'}
     peerDependencies:
       typescript: ^5 || ^6 || ^7
@@ -3496,8 +3496,8 @@ packages:
     resolution: {integrity: sha512-ZIfcLJC+7E7FBFnDxm9MPmt7D+DidyQ26lewieO75AdhA2ayMtsJSES0iWzqJQbcVRSrTufQoy0DR94xHue0oA==}
     engines: {node: '>=10.4.0'}
 
-  plist@5.1.1:
-    resolution: {integrity: sha512-n55fGiwWNHf6zFdP9qvtr1x7P898lfJ/rbDvB3pYqVRcO+iG3sl5SSkGSLiIoAI9ZZc2F3Ga/5wPtM8EqhgSqA==}
+  plist@5.1.2:
+    resolution: {integrity: sha512-sAsRKAzFGIdewBCE1IptS7Ncvi0JTjTkFrhjwjT6dDS+R3PIrSLosErSJCfpfnpJ1v5lRh7ZLQnERZnEiUDj/A==}
     engines: {node: '>=18'}
 
   possible-typed-array-names@1.1.0:
@@ -4370,7 +4370,7 @@ snapshots:
 
   '@babel/helper-string-parser@7.29.14': {}
 
-  '@babel/helper-string-parser@8.1.2': {}
+  '@babel/helper-string-parser@8.1.3': {}
 
   '@babel/helper-validator-identifier@7.29.7': {}
 
@@ -4395,9 +4395,9 @@ snapshots:
     dependencies:
       '@babel/types': 7.29.14
 
-  '@babel/parser@8.1.2':
+  '@babel/parser@8.1.3':
     dependencies:
-      '@babel/types': 8.1.2
+      '@babel/types': 8.1.3
 
   '@babel/plugin-bugfix-firefox-class-in-computed-class-key@7.29.7(@babel/core@7.29.13)':
     dependencies:
@@ -4904,9 +4904,9 @@ snapshots:
       '@babel/helper-string-parser': 7.29.14
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@babel/types@8.1.2':
+  '@babel/types@8.1.3':
     dependencies:
-      '@babel/helper-string-parser': 8.1.2
+      '@babel/helper-string-parser': 8.1.3
       '@babel/helper-validator-identifier': 8.0.6
 
   '@cacheable/memory@2.2.0':
@@ -5657,19 +5657,19 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@inglorious/capacitor@0.5.1(@types/node@26.6.6)':
+  '@inglorious/capacitor@0.5.2(@types/node@26.6.6)':
     dependencies:
       '@capacitor/assets': 4.0.0(@types/node@26.6.6)
       '@trapezedev/project': 7.1.13
       playwright-core: 1.65.1
-      plist: 5.1.1
+      plist: 5.1.2
       sharp: 0.35.5(@types/node@26.6.6)
     transitivePeerDependencies:
       - '@types/node'
       - encoding
       - supports-color
 
-  '@inglorious/eslint-config@1.2.0(@eslint/js@10.0.1(eslint@10.15.0(jiti@2.7.0)))(@typescript-eslint/eslint-plugin@8.73.0(@typescript-eslint/parser@8.73.0(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2))(@typescript-eslint/parser@8.73.0(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2))(eslint-plugin-simple-import-sort@14.0.0(eslint@10.15.0(jiti@2.7.0)))(eslint@10.15.0(jiti@2.7.0))':
+  '@inglorious/eslint-config@1.2.2(@eslint/js@10.0.1(eslint@10.15.0(jiti@2.7.0)))(@typescript-eslint/eslint-plugin@8.73.0(@typescript-eslint/parser@8.73.0(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2))(@typescript-eslint/parser@8.73.0(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2))(eslint-plugin-simple-import-sort@14.0.0(eslint@10.15.0(jiti@2.7.0)))(eslint@10.15.0(jiti@2.7.0))':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.15.0(jiti@2.7.0))
       eslint: 10.15.0(jiti@2.7.0)
@@ -5681,7 +5681,7 @@ snapshots:
       '@typescript-eslint/eslint-plugin': 8.73.0(@typescript-eslint/parser@8.73.0(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2))(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2)
       '@typescript-eslint/parser': 8.73.0(@typescript/typescript6@6.0.2)(eslint@10.15.0(jiti@2.7.0))(typescript@7.0.2)
 
-  '@inglorious/firebase@0.2.0(@capacitor-firebase/analytics@8.6.0(@capacitor/core@8.6.2)(firebase@12.19.0))(@capacitor-firebase/messaging@8.6.0(@capacitor/core@8.6.2)(firebase@12.19.0))(@capacitor/core@8.6.2)(firebase@12.19.0)':
+  '@inglorious/firebase@0.2.1(@capacitor-firebase/analytics@8.6.0(@capacitor/core@8.6.2)(firebase@12.19.0))(@capacitor-firebase/messaging@8.6.0(@capacitor/core@8.6.2)(firebase@12.19.0))(@capacitor/core@8.6.2)(firebase@12.19.0)':
     dependencies:
       '@capacitor/core': 8.6.2
       firebase: 12.19.0
@@ -5689,40 +5689,40 @@ snapshots:
       '@capacitor-firebase/analytics': 8.6.0(@capacitor/core@8.6.2)(firebase@12.19.0)
       '@capacitor-firebase/messaging': 8.6.0(@capacitor/core@8.6.2)(firebase@12.19.0)
 
-  '@inglorious/i18n@2.1.0(@typescript/typescript6@6.0.2)':
+  '@inglorious/i18n@2.1.2(@typescript/typescript6@6.0.2)':
     dependencies:
-      i18next: 27.2.2(@typescript/typescript6@6.0.2)
+      i18next: 27.2.10(@typescript/typescript6@6.0.2)
     transitivePeerDependencies:
       - typescript
 
-  '@inglorious/store@12.9.0(@inglorious/utils@5.4.0)':
+  '@inglorious/store@12.9.6(@inglorious/utils@5.10.0)':
     dependencies:
-      '@inglorious/utils': 5.4.0
+      '@inglorious/utils': 5.10.0
       mutative: 2.0.2
 
-  '@inglorious/supabase@0.13.2(@supabase/supabase-js@2.119.2)':
+  '@inglorious/supabase@0.14.0(@supabase/supabase-js@2.119.2)':
     dependencies:
       '@supabase/supabase-js': 2.119.2
       fflate: 0.8.3
 
-  '@inglorious/ui@9.20.3(@inglorious/store@12.9.0(@inglorious/utils@5.4.0))(@inglorious/utils@5.4.0)(@inglorious/web@6.31.0(@inglorious/store@12.9.0(@inglorious/utils@5.4.0)))':
+  '@inglorious/ui@9.21.1(@inglorious/store@12.9.6(@inglorious/utils@5.10.0))(@inglorious/utils@5.10.0)(@inglorious/web@6.32.0(@inglorious/store@12.9.6(@inglorious/utils@5.10.0)))':
     dependencies:
-      '@inglorious/store': 12.9.0(@inglorious/utils@5.4.0)
-      '@inglorious/utils': 5.4.0
-      '@inglorious/web': 6.31.0(@inglorious/store@12.9.0(@inglorious/utils@5.4.0))
+      '@inglorious/store': 12.9.6(@inglorious/utils@5.10.0)
+      '@inglorious/utils': 5.10.0
+      '@inglorious/web': 6.32.0(@inglorious/store@12.9.6(@inglorious/utils@5.10.0))
 
-  '@inglorious/utils@5.4.0': {}
+  '@inglorious/utils@5.10.0': {}
 
-  '@inglorious/vite-plugin-hmr@1.1.0(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
+  '@inglorious/vite-plugin-hmr@1.1.1(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
-      '@babel/parser': 8.1.2
+      '@babel/parser': 8.1.3
       magic-string: 1.4.5
       vite: 8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
 
-  '@inglorious/web@6.31.0(@inglorious/store@12.9.0(@inglorious/utils@5.4.0))':
+  '@inglorious/web@6.32.0(@inglorious/store@12.9.6(@inglorious/utils@5.10.0))':
     dependencies:
-      '@inglorious/store': 12.9.0(@inglorious/utils@5.4.0)
-      '@inglorious/utils': 5.4.0
+      '@inglorious/store': 12.9.6(@inglorious/utils@5.10.0)
+      '@inglorious/utils': 5.10.0
       '@lit-labs/ssr-client': 1.1.8
       lit-html: 3.3.3
 
@@ -7193,7 +7193,7 @@ snapshots:
 
   human-id@4.2.2: {}
 
-  i18next@27.2.2(@typescript/typescript6@6.0.2):
+  i18next@27.2.10(@typescript/typescript6@6.0.2):
     optionalDependencies:
       typescript: '@typescript/typescript6@6.0.2'
 
@@ -7657,7 +7657,7 @@ snapshots:
       base64-js: 1.5.1
       xmlbuilder: 15.1.1
 
-  plist@5.1.1:
+  plist@5.1.2:
     dependencies:
       '@xmldom/xmldom': 0.9.12
       xmlbuilder: 15.1.1
